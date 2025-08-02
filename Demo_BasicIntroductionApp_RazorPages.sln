@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Demo_BasicIntroductionApp_RazorPages", "Demo_BasicIntroductionApp_RazorPages.csproj", "{AB5FF67D-AD11-46D5-AAB6-EF2F27492FBE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AB5FF67D-AD11-46D5-AAB6-EF2F27492FBE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB5FF67D-AD11-46D5-AAB6-EF2F27492FBE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB5FF67D-AD11-46D5-AAB6-EF2F27492FBE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB5FF67D-AD11-46D5-AAB6-EF2F27492FBE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A2B7CA78-AFBA-4180-A216-C1DD096CD453}
+	EndGlobalSection
+EndGlobal
